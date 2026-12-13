@@ -103,7 +103,6 @@
 		9A8D4857307B53C9004F9331 /* fluid_list.c in Sources */ = {isa = PBXBuildFile; fileRef = 9A8D47FA307B53C9004F9331 /* fluid_list.c */; };
 		9A8D485A307B53C9004F9331 /* fluid_conv.c in Sources */ = {isa = PBXBuildFile; fileRef = 9A8D47F3307B53C9004F9331 /* fluid_conv.c */; };
 		9A8D485B307B53C9004F9331 /* fluid_dart.c in Sources */ = {isa = PBXBuildFile; fileRef = 9A8D4798307B53C9004F9331 /* fluid_dart.c */; };
-		9A8D485C307B53C9004F9331 /* fluid_interp_coeff_sinc7.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 9A8D47B4307B53C9004F9331 /* fluid_interp_coeff_sinc7.cpp */; };
 		9A8D485D307B53C9004F9331 /* fluid_cb2amp.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 9A8D47AE307B53C9004F9331 /* fluid_cb2amp.cpp */; };
 		9A8D485E307B53C9004F9331 /* fluid_lfo.c in Sources */ = {isa = PBXBuildFile; fileRef = 9A8D47CA307B53C9004F9331 /* fluid_lfo.c */; };
 		9A8D485F307B53C9004F9331 /* fluid_adriver.c in Sources */ = {isa = PBXBuildFile; fileRef = 9A8D478F307B53C9004F9331 /* fluid_adriver.c */; };
@@ -723,7 +722,6 @@
 				9A8D4857307B53C9004F9331 /* fluid_list.c in Sources */,
 				9A8D485A307B53C9004F9331 /* fluid_conv.c in Sources */,
 				9A8D485B307B53C9004F9331 /* fluid_dart.c in Sources */,
-				9A8D485C307B53C9004F9331 /* fluid_interp_coeff_sinc7.cpp in Sources */,
 				9A8D485D307B53C9004F9331 /* fluid_cb2amp.cpp in Sources */,
 				9A8D485E307B53C9004F9331 /* fluid_lfo.c in Sources */,
 				9A8D485F307B53C9004F9331 /* fluid_adriver.c in Sources */,
